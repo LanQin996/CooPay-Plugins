@@ -1,6 +1,6 @@
 {
   "sourceId": "official",
-  "sequence": 20,
+  "sequence": 21,
   "plugins": [
     {
       "id": "alipay_complaint",
@@ -232,6 +232,17 @@
       "path": "packages/wechat_complaint/3.1.0.zip",
       "size": 10458,
       "sha256": "b2f412bd0535de5b95a212f6893309a2f36e55c6e1ee8948741bdd5a7c4add40"
+    },
+    {
+      "id": "wechat_complaint",
+      "name": "微信投诉",
+      "domain": "complaint",
+      "description": "修复带填充的投诉图片 ID 下载失败，沿用 3.1.0 的 API 和迁移 0077 要求",
+      "version": "3.1.1",
+      "minHostProtocol": 2,
+      "path": "packages/wechat_complaint/3.1.1.zip",
+      "size": 10630,
+      "sha256": "38ad3f589b79d8a4dd999ca07adfe0e41c41f3919fc7dde3004c6aface6899c6"
     },
     {
       "id": "wechat_payment",
