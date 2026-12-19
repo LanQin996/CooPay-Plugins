@@ -1,6 +1,6 @@
 {
   "sourceId": "official",
-  "sequence": 21,
+  "sequence": 22,
   "plugins": [
     {
       "id": "alipay_complaint",
@@ -243,6 +243,17 @@
       "path": "packages/wechat_complaint/3.1.1.zip",
       "size": 10630,
       "sha256": "38ad3f589b79d8a4dd999ca07adfe0e41c41f3919fc7dde3004c6aface6899c6"
+    },
+    {
+      "id": "wechat_complaint",
+      "name": "微信投诉",
+      "domain": "complaint",
+      "description": "修复微信返回无签名头的投诉证据图片时出现的 502，沿用 3.1.0 的 API 和迁移 0077 要求",
+      "version": "3.1.2",
+      "minHostProtocol": 2,
+      "path": "packages/wechat_complaint/3.1.2.zip",
+      "size": 10804,
+      "sha256": "e40f91d3f47ce6f7010e011a70bde2ee5b4d0f4d53fe17e5e1f6541765652b4c"
     },
     {
       "id": "wechat_payment",
