@@ -1,6 +1,6 @@
 {
   "sourceId": "official",
-  "sequence": 22,
+  "sequence": 23,
   "plugins": [
     {
       "id": "alipay_complaint",
@@ -331,6 +331,17 @@
       "path": "packages/wechat_payment_v2/1.1.0.zip",
       "size": 5812,
       "sha256": "fc6023e83e412ad4e80a65704321ca88cd20813b8a07528b8e0a144f4ff531cc"
+    },
+    {
+      "id": "zevost_sms",
+      "name": "知我云短信",
+      "domain": "sms",
+      "description": "知我云短信",
+      "version": "1.0.0",
+      "minHostProtocol": 2,
+      "path": "packages/zevost_sms/1.0.0.zip",
+      "size": 3097,
+      "sha256": "c2bd9bde2077db87f238a782a8855c48172f60868cc664a4d6e871c9adac3b44"
     }
   ]
 }

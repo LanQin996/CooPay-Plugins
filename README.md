@@ -36,6 +36,9 @@
 | 微信投诉 | `wechat_complaint` | 3.1.2 |
 | 微信支付（API v3） | `wechat_payment` | 3.0.5 |
 | 微信支付（API v2，可选退款证书） | `wechat_payment_v2` | 1.1.0 |
+| 知我云短信 | `zevost_sms` | 1.0.0 |
+
+知我云短信 1.0.0 需要宿主支持 `sms.template-parameters.v1`。请在后台配置用户名、API Key 和带【】的完整签名。使用已审核的知我云本地数字模板 ID，验证码模板变量为 `{code}`，投诉通知模板变量为 `{order}`。插件确认的是接口受理结果，最终送达请查看知我云回执。
 
 所有包要求宿主插件协议 v2。微信支付插件使用微信 API v3；插件协议版本与渠道 API 版本不同。debug 插件仅供本地调试。ZIP 为跨平台 Lua 包，运行时由 API 启动隔离子进程。
 
